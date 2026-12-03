@@ -172,3 +172,6 @@ sample_images
 
 # Raw outputs of scripts/segmentation_survey.py (uploaded as workflow artifacts)
 survey_raw/
+
+# Local Visual Studio Code workspace settings
+/.vscode/
